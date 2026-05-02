@@ -1,0 +1,5 @@
+Language,Model,Texts Processed,Total Words,Total Entities,Entity Density / 100 Words,No-Entity Texts,No-Entity Rate,Example Entities,LOC,MISC,ORG,PER
+English,spaCy xx_ent_wiki_sm,20,1221,93,7.62,0,0.0,IPCC (MISC); Sixth Assessment Report (MISC); Celsius (PER),27,15,39,12
+English,HF xlm-roberta WikiANN,20,1221,93,7.62,0,0.0,Antonio Guterres (PER); COP (ORG); Dubai (LOC),28,0,55,10
+Arabic,spaCy xx_ent_wiki_sm,20,930,20,2.15,5,0.25,وأكد التقرير (PER); وقّع الأردن (MISC); وأكد وزير (PER),2,7,2,9
+Arabic,HF xlm-roberta WikiANN,20,930,63,6.77,0,0.0,الهيئة الحكومية الدولية المعنية بتغير المناخ (ORG); الأردن (LOC); البنك الدولي (ORG),29,0,32,2

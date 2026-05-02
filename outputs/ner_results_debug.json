@@ -1,0 +1,177 @@
+{
+  "English": {
+    "spaCy xx_ent_wiki_sm": {
+      "texts_processed": 20,
+      "total_words": 1221,
+      "total_entities": 93,
+      "entity_density_per_100_words": 7.62,
+      "no_entity_texts": 0,
+      "no_entity_rate": 0.0,
+      "label_counts": {
+        "MISC": 15,
+        "PER": 12,
+        "ORG": 39,
+        "LOC": 27
+      },
+      "examples": [
+        "IPCC (MISC)",
+        "Sixth Assessment Report (MISC)",
+        "Celsius (PER)"
+      ],
+      "examples_by_label": {
+        "MISC": [
+          "IPCC",
+          "Sixth Assessment Report",
+          "NDCs",
+          "Carbon Border Adjustment Mechanism",
+          "Climate Ambition Summit"
+        ],
+        "PER": [
+          "Celsius",
+          "Antonio Guterres",
+          "Ajay Banga",
+          "Jordan",
+          "Simon Stiell"
+        ],
+        "ORG": [
+          "COP",
+          "United Arab Emirates",
+          "World Bank",
+          "Sub-Saharan Africa",
+          "World Bank"
+        ],
+        "LOC": [
+          "COP28",
+          "Dubai",
+          "South Asia",
+          "New York",
+          "Songdo"
+        ]
+      }
+    },
+    "HF xlm-roberta WikiANN": {
+      "texts_processed": 20,
+      "total_words": 1221,
+      "total_entities": 93,
+      "entity_density_per_100_words": 7.62,
+      "no_entity_texts": 0,
+      "no_entity_rate": 0.0,
+      "label_counts": {
+        "PER": 10,
+        "ORG": 55,
+        "LOC": 28
+      },
+      "examples": [
+        "Antonio Guterres (PER)",
+        "COP (ORG)",
+        "Dubai (LOC)"
+      ],
+      "examples_by_label": {
+        "PER": [
+          "Antonio Guterres",
+          "United Arab Emirates",
+          "cy",
+          "Ajay Banga",
+          "Simon Stiell"
+        ],
+        "ORG": [
+          "COP",
+          "COP",
+          "World Bank",
+          "World Bank President",
+          "National Climate Change Policy"
+        ],
+        "LOC": [
+          "Dubai",
+          "Sub-Saharan Africa",
+          "South Asia",
+          "New York",
+          "Songdo"
+        ]
+      }
+    }
+  },
+  "Arabic": {
+    "spaCy xx_ent_wiki_sm": {
+      "texts_processed": 20,
+      "total_words": 930,
+      "total_entities": 20,
+      "entity_density_per_100_words": 2.15,
+      "no_entity_texts": 5,
+      "no_entity_rate": 0.25,
+      "label_counts": {
+        "PER": 9,
+        "MISC": 7,
+        "ORG": 2,
+        "LOC": 2
+      },
+      "examples": [
+        "وأكد التقرير (PER)",
+        "وقّع الأردن (MISC)",
+        "وأكد وزير (PER)"
+      ],
+      "examples_by_label": {
+        "PER": [
+          "وأكد التقرير",
+          "وأكد وزير",
+          "ويرتبط",
+          "وساهمت",
+          "وتجاوزت درجات"
+        ],
+        "MISC": [
+          "وقّع الأردن",
+          "وتهدف",
+          "يُدار",
+          "نُشرت",
+          "ودُفعت"
+        ],
+        "ORG": [
+          "دول",
+          "وثّق"
+        ],
+        "LOC": [
+          "ويمثل",
+          "قدّر"
+        ]
+      }
+    },
+    "HF xlm-roberta WikiANN": {
+      "texts_processed": 20,
+      "total_words": 930,
+      "total_entities": 63,
+      "entity_density_per_100_words": 6.77,
+      "no_entity_texts": 0,
+      "no_entity_rate": 0.0,
+      "label_counts": {
+        "ORG": 32,
+        "LOC": 29,
+        "PER": 2
+      },
+      "examples": [
+        "الهيئة الحكومية الدولية المعنية بتغير المناخ (ORG)",
+        "الأردن (LOC)",
+        "البنك الدولي (ORG)"
+      ],
+      "examples_by_label": {
+        "ORG": [
+          "الهيئة الحكومية الدولية المعنية بتغير المناخ",
+          "البنك الدولي",
+          "مؤتمر الأطراف الثامن والعشرين",
+          "منظمة الأغذية والزراعة",
+          "الأمم المتحدة"
+        ],
+        "LOC": [
+          "الأردن",
+          "وادي الأردن",
+          "دبي",
+          "المناخ",
+          "جنوب أوروبا"
+        ],
+        "PER": [
+          "البيئة الأردن",
+          "دان"
+        ]
+      }
+    }
+  }
+}
